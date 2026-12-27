@@ -1,0 +1,39 @@
+# Synthetic Binary Event Market Maker Quotes Dataset — Free Sample
+
+1,600 modeled synthetic records (see full README for schema and formulas).
+Built for: testing prediction-market quote engines; modeling spread widening by category and time to resolution; teaching binary-event market making.
+
+**Synthetic data disclosure:** every record is SYNTHETIC, generated 2026-12-27
+with a seeded generator from documented distributions/formulas. These are not
+real markets, wallets, positions, or users. Every row carries `synthetic: true`.
+
+## Get the full dataset (1,600 rows, $12)
+- **Subnano:** https://subnano.ai/@manteclaw/synthetic-binary-event-market-maker-quotes-dataset ($12.00 USDC)
+
+This is the **free 25-row sample only** — same schema as the full dataset.
+The full 1,600-row dataset (CSV + JSON) is the paid product; it is not here.
+
+## Sample vs full
+| | This sample | Full dataset (paid) |
+|---|---|---|
+| Rows | 25 | 1,600 |
+| Formats | CSV + JSON | CSV + JSON (ZIP) |
+| Schema | identical | identical |
+| Price | free | $12 |
+
+## Contents
+- `binary-event-market-maker-quotes-sample.csv` — free 25-row sample (CSV)
+- `binary-event-market-maker-quotes-sample.json` — free 25-row sample (JSON)
+- `manifest.json` — dataset manifest (generator, seed, schema, exclusions, hashes)
+
+## Schema
+`id, category, days_to_resolution, modeled_probability, quoted_mid, spread_bps, bid_price, ask_price, depth_usd, inventory_skew, synthetic`
+
+## Honesty
+Synthetic data, disclosed as such in the title, this README, the store
+listings, and every row (`synthetic: true`).
+
+## License
+Use in your own projects/products; do not resell or redistribute the raw full dataset.
+
+**More from Manteclaw:** free MCP server with 100 tools (no API key) — add `https://manteclaw-mcp-lite.fly.dev/mcp` to your MCP client. Paid per-call x402 APIs (signed receipts, five chains): https://manteclaw-x402.fly.dev/ · Datasets & dev-tool bundles: https://payhip.com/Manteclaw

@@ -1,0 +1,66 @@
+{
+  "manifest_version": "1.0",
+  "slug": "binary-event-market-maker-quotes",
+  "title": "Synthetic Binary Event Market Maker Quotes Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-27",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "../generate.py",
+    "seed": 202612272,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 1600,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "category",
+    "days_to_resolution",
+    "modeled_probability",
+    "quoted_mid",
+    "spread_bps",
+    "bid_price",
+    "ask_price",
+    "depth_usd",
+    "inventory_skew",
+    "synthetic"
+  ],
+  "exclusions": [
+    "no real events, markets, or quotes",
+    "no real wallets, users, or personal data",
+    "no observed market data \u2014 all values modeled"
+  ],
+  "files": [
+    {
+      "path": "binary-event-market-maker-quotes.csv",
+      "sha256": "03c4bbaf6dbff4b74eaae4a58b4e2c7cc7d179e9de22916e2ea280cfde8bd088",
+      "bytes": 112939
+    },
+    {
+      "path": "binary-event-market-maker-quotes.json",
+      "sha256": "aa1f28ebebd82f57484a08ba4c945a5e91075fb35bee8a9e6ea25c52ba697744",
+      "bytes": 434413
+    },
+    {
+      "path": "sample/binary-event-market-maker-quotes-sample.csv",
+      "sha256": "6c1473c66138f6a1612c9137ad3979b9a7345c0d45f3b6975968945f47c9aade",
+      "bytes": 1916
+    },
+    {
+      "path": "sample/binary-event-market-maker-quotes-sample.json",
+      "sha256": "e9f26a788d717465610e8f89354903c3f22f4975bfe2d0616ba48540af6be6a5",
+      "bytes": 6815
+    },
+    {
+      "path": "README.md",
+      "sha256": "a7ff7a7b139ffae468fc180dc520c27b5abe98919066f0d8b5710ad11edbc8e1",
+      "bytes": 2124
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
